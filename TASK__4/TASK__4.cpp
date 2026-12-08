@@ -1,4 +1,4 @@
-﻿/*******************************
+﻿﻿/*******************************
 * Автор: Ли Даниил             *
 * Задание: Циклы с ветвлениями *
 * Вариант: 13                  *
@@ -10,10 +10,8 @@
 using namespace std;
 
 int main() {
-
   constexpr int countOfDigitsAfterPoint = 3;
   constexpr int countOfEmptyPlace = 60;
-
   double t1, t2, wide1, wide2, lambda1, lambda2, tempCoord,
          wallCoord, thermalConductance1, thermalConductance2, tc;
   int temperatureCount;
@@ -44,7 +42,6 @@ int main() {
        << setw(countOfEmptyPlace) << "x" << endl;
 
   for (int temperatureIndex = 0; temperatureIndex < temperatureCount; ++temperatureIndex) {
-
     cout << "The temperature of the wall at the location: ";
     cin >> tempCoord;
 
@@ -56,6 +53,6 @@ int main() {
 
     cout << setw(countOfEmptyPlace) << wallCoord / 100.0 << endl;
   }
-  
+
   return 0;
 }
